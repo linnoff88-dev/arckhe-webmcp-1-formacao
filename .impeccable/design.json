@@ -13,8 +13,8 @@
       "operational-cyan": {
         "role": "secondary",
         "displayName": "Ciano Operacional",
-        "canonical": "#38bdf8",
-        "tonalRamp": ["#052b3b", "#074962", "#09688b", "#0c89b5", "#18a8db", "#38bdf8", "#8cdcff", "#e0f7ff"]
+        "canonical": "#697B93",
+        "tonalRamp": ["#052b3b", "#074962", "#09688b", "#0c89b5", "#18a8db", "#697B93", "#8cdcff", "#e0f7ff"]
       },
       "canvas-dark": {
         "role": "neutral",
@@ -143,7 +143,7 @@
       "refersTo": "button-primary",
       "description": "A açêo decisiva da página; use uma por contexto imediato.",
       "html": "<button class=\"ds-btn-primary\">Analisar meu site <svg viewBox=\"0 0 24 24\" aria-hidden=\"true\"><path d=\"M5 12h14m-5-5 5 5-5 5\"/></svg></button>",
-      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.875rem 1.5rem;border:0;border-radius:.75rem;background:var(--wm-amber,#facc15);color:#111827;font:700 .875rem/1.35 Inter,ui-sans-serif,system-ui,sans-serif;cursor:pointer;transition:background-color 180ms cubic-bezier(.4,0,.2,1),filter 180ms cubic-bezier(.4,0,.2,1)}.ds-btn-primary svg{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:2}.ds-btn-primary:hover{background:#fde047}.ds-btn-primary:focus-visible{outline:3px solid var(--wm-cyan,#38bdf8);outline-offset:2px}.ds-btn-primary:active{filter:brightness(.96)}"
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.875rem 1.5rem;border:0;border-radius:.75rem;background:var(--wm-amber,#facc15);color:#111827;font:700 .875rem/1.35 Inter,ui-sans-serif,system-ui,sans-serif;cursor:pointer;transition:background-color 180ms cubic-bezier(.4,0,.2,1),filter 180ms cubic-bezier(.4,0,.2,1)}.ds-btn-primary svg{width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-width:2}.ds-btn-primary:hover{background:#fde047}.ds-btn-primary:focus-visible{outline:3px solid var(--wm-cyan,#697B93);outline-offset:2px}.ds-btn-primary:active{filter:brightness(.96)}"
     },
     {
       "name": "Secondary Surface Button",
@@ -151,7 +151,7 @@
       "refersTo": "button-secondary",
       "description": "Açêo secundária sóbria, construída com superfície e borda.",
       "html": "<button class=\"ds-btn-secondary\">Explorar as quatro fases</button>",
-      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;justify-content:center;padding:.875rem 1.5rem;border:1px solid var(--wm-line,#374151);border-radius:.75rem;background:var(--wm-panel,#1f2937);color:#e6e6e6;font:600 .875rem/1.35 Inter,ui-sans-serif,system-ui,sans-serif;cursor:pointer;transition:background-color 180ms cubic-bezier(.4,0,.2,1),border-color 180ms cubic-bezier(.4,0,.2,1)}.ds-btn-secondary:hover{background:#374151;border-color:#4b5563}.ds-btn-secondary:focus-visible{outline:3px solid var(--wm-cyan,#38bdf8);outline-offset:2px}.ds-btn-secondary:active{background:#2d3748}"
+      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;justify-content:center;padding:.875rem 1.5rem;border:1px solid var(--wm-line,#374151);border-radius:.75rem;background:var(--wm-panel,#1f2937);color:#e6e6e6;font:600 .875rem/1.35 Inter,ui-sans-serif,system-ui,sans-serif;cursor:pointer;transition:background-color 180ms cubic-bezier(.4,0,.2,1),border-color 180ms cubic-bezier(.4,0,.2,1)}.ds-btn-secondary:hover{background:#374151;border-color:#4b5563}.ds-btn-secondary:focus-visible{outline:3px solid var(--wm-cyan,#697B93);outline-offset:2px}.ds-btn-secondary:active{background:#2d3748}"
     },
     {
       "name": "URL Field",
@@ -159,14 +159,14 @@
       "refersTo": "input-url",
       "description": "Campo operacional de alta largura para iniciar o diagnóstico.",
       "html": "<label class=\"ds-field-label\" for=\"ds-url\">URL do site</label><input class=\"ds-input-url\" id=\"ds-url\" type=\"url\" placeholder=\"https://seu-site.com\">",
-      "css": ".ds-field-label{display:block;margin-bottom:.5rem;color:#e6e6e6;font:600 .875rem/1.35 Inter,ui-sans-serif,system-ui,sans-serif}.ds-input-url{width:100%;padding:.875rem 1rem;border:1px solid var(--wm-line,#374151);border-radius:.75rem;background:var(--wm-panel,#1f2937);color:#e6e6e6;font:400 1rem/1.5 Inter,ui-sans-serif,system-ui,sans-serif;transition:border-color 180ms cubic-bezier(.4,0,.2,1)}.ds-input-url::placeholder{color:#a8a8b3}.ds-input-url:hover{border-color:#4b5563}.ds-input-url:focus-visible{border-color:var(--wm-cyan,#38bdf8);outline:3px solid color-mix(in srgb,var(--wm-cyan,#38bdf8) 45%,transparent);outline-offset:2px}"
+      "css": ".ds-field-label{display:block;margin-bottom:.5rem;color:#e6e6e6;font:600 .875rem/1.35 Inter,ui-sans-serif,system-ui,sans-serif}.ds-input-url{width:100%;padding:.875rem 1rem;border:1px solid var(--wm-line,#374151);border-radius:.75rem;background:var(--wm-panel,#1f2937);color:#e6e6e6;font:400 1rem/1.5 Inter,ui-sans-serif,system-ui,sans-serif;transition:border-color 180ms cubic-bezier(.4,0,.2,1)}.ds-input-url::placeholder{color:#a8a8b3}.ds-input-url:hover{border-color:#4b5563}.ds-input-url:focus-visible{border-color:var(--wm-cyan,#697B93);outline:3px solid color-mix(in srgb,var(--wm-cyan,#697B93) 45%,transparent);outline-offset:2px}"
     },
     {
       "name": "Phase Navigation",
       "kind": "nav",
       "description": "Navegaçêo compacta com cada fase revelando sua cor semântica.",
       "html": "<nav class=\"ds-nav\" aria-label=\"Fases\"><a class=\"ds-nav-link ds-nav-builder\" href=\"#\">Builder</a><a class=\"ds-nav-link ds-nav-integrator\" href=\"#\">Integrator</a><a class=\"ds-nav-link ds-nav-agent\" href=\"#\">Agent</a><a class=\"ds-nav-link ds-nav-expert\" href=\"#\">Expert</a></nav>",
-      "css": ".ds-nav{display:flex;align-items:center;gap:.25rem;padding:.5rem;border-bottom:1px solid var(--wm-line,#374151);background:rgba(17,24,39,.95);font-family:Inter,ui-sans-serif,system-ui,sans-serif}.ds-nav-link{padding:.5rem .75rem;border-radius:.5rem;color:#a8a8b3;text-decoration:none;font-size:.875rem;font-weight:600;transition:color 180ms cubic-bezier(.4,0,.2,1),background-color 180ms cubic-bezier(.4,0,.2,1)}.ds-nav-builder:hover{color:#34d399;background:rgba(52,211,153,.1)}.ds-nav-integrator:hover{color:#60a5fa;background:rgba(96,165,250,.1)}.ds-nav-agent:hover{color:#c084fc;background:rgba(192,132,252,.1)}.ds-nav-expert:hover{color:#fbbf24;background:rgba(251,191,36,.1)}.ds-nav-link:focus-visible{outline:3px solid var(--wm-cyan,#38bdf8);outline-offset:2px}.ds-nav-link:active{background:#374151}"
+      "css": ".ds-nav{display:flex;align-items:center;gap:.25rem;padding:.5rem;border-bottom:1px solid var(--wm-line,#374151);background:rgba(17,24,39,.95);font-family:Inter,ui-sans-serif,system-ui,sans-serif}.ds-nav-link{padding:.5rem .75rem;border-radius:.5rem;color:#a8a8b3;text-decoration:none;font-size:.875rem;font-weight:600;transition:color 180ms cubic-bezier(.4,0,.2,1),background-color 180ms cubic-bezier(.4,0,.2,1)}.ds-nav-builder:hover{color:#34d399;background:rgba(52,211,153,.1)}.ds-nav-integrator:hover{color:#60a5fa;background:rgba(96,165,250,.1)}.ds-nav-agent:hover{color:#c084fc;background:rgba(192,132,252,.1)}.ds-nav-expert:hover{color:#fbbf24;background:rgba(251,191,36,.1)}.ds-nav-link:focus-visible{outline:3px solid var(--wm-cyan,#697B93);outline-offset:2px}.ds-nav-link:active{background:#374151}"
     },
     {
       "name": "Technical Phase Card",
@@ -174,7 +174,7 @@
       "refersTo": "card-technical",
       "description": "Cartêo plano que conecta fase, escopo e entrega executável.",
       "html": "<article class=\"ds-phase-card\"><div class=\"ds-phase-head\"><h3>WebMCP Builder</h3><span>Módulos 1–4</span></div><p>Instrumente formulários e funções JavaScript sem quebrar a experiência humana.</p><strong>Entrega: site com ferramentas descobertas e executáveis.</strong></article>",
-      "css": ".ds-phase-card{max-width:34rem;padding:1.5rem;border:1px solid var(--wm-line,#374151);border-radius:.75rem;background:var(--wm-panel,#1f2937);color:#e6e6e6;font-family:Inter,ui-sans-serif,system-ui,sans-serif;transition:border-color 180ms cubic-bezier(.4,0,.2,1)}.ds-phase-card:hover{border-color:#4b5563}.ds-phase-card:focus-within{outline:3px solid var(--wm-cyan,#38bdf8);outline-offset:2px}.ds-phase-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem}.ds-phase-head h3{margin:0;font-size:1.5rem;line-height:1.25}.ds-phase-head span,.ds-phase-card strong{color:#34d399;font-size:.875rem}.ds-phase-card p{margin:.75rem 0 1.25rem;color:#a8a8b3;line-height:1.6}.ds-phase-card strong{display:block;font-weight:500}"
+      "css": ".ds-phase-card{max-width:34rem;padding:1.5rem;border:1px solid var(--wm-line,#374151);border-radius:.75rem;background:var(--wm-panel,#1f2937);color:#e6e6e6;font-family:Inter,ui-sans-serif,system-ui,sans-serif;transition:border-color 180ms cubic-bezier(.4,0,.2,1)}.ds-phase-card:hover{border-color:#4b5563}.ds-phase-card:focus-within{outline:3px solid var(--wm-cyan,#697B93);outline-offset:2px}.ds-phase-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.75rem}.ds-phase-head h3{margin:0;font-size:1.5rem;line-height:1.25}.ds-phase-head span,.ds-phase-card strong{color:#34d399;font-size:.875rem}.ds-phase-card p{margin:.75rem 0 1.25rem;color:#a8a8b3;line-height:1.6}.ds-phase-card strong{display:block;font-weight:500}"
     },
     {
       "name": "Readiness Report Panel",
@@ -182,21 +182,21 @@
       "refersTo": "panel-diagram",
       "description": "Painel operacional que mantém o estado do diagnóstico visível.",
       "html": "<section class=\"ds-report\"><header><span class=\"ds-report-dot\"></span><strong>Relatório de prontidêo</strong><small>modo passivo</small></header><div class=\"ds-report-body\"><h3>O relatório aparecerá aqui.</h3><p>Ferramentas, bloqueadores, evidências e recomendações serêo organizados neste painel.</p></div></section>",
-      "css": ".ds-report{min-height:20rem;overflow:hidden;border:1px solid var(--wm-line,#374151);border-radius:1rem;background:var(--wm-panel,#1f2937);color:#e6e6e6;font-family:Inter,ui-sans-serif,system-ui,sans-serif}.ds-report header{display:flex;align-items:center;gap:.5rem;padding:1rem 1.25rem;border-bottom:1px solid var(--wm-line,#374151)}.ds-report header small{margin-left:auto;color:#a8a8b3}.ds-report-dot{width:.5rem;height:.5rem;border-radius:9999px;background:var(--wm-cyan,#38bdf8)}.ds-report-body{padding:2rem}.ds-report-body h3{margin:0 0 .75rem;font-size:1.5rem}.ds-report-body p{max-width:32rem;margin:0;color:#a8a8b3;line-height:1.6}.ds-report:hover{border-color:#4b5563}.ds-report:focus-within{outline:3px solid var(--wm-cyan,#38bdf8);outline-offset:2px}"
+      "css": ".ds-report{min-height:20rem;overflow:hidden;border:1px solid var(--wm-line,#374151);border-radius:1rem;background:var(--wm-panel,#1f2937);color:#e6e6e6;font-family:Inter,ui-sans-serif,system-ui,sans-serif}.ds-report header{display:flex;align-items:center;gap:.5rem;padding:1rem 1.25rem;border-bottom:1px solid var(--wm-line,#374151)}.ds-report header small{margin-left:auto;color:#a8a8b3}.ds-report-dot{width:.5rem;height:.5rem;border-radius:9999px;background:var(--wm-cyan,#697B93)}.ds-report-body{padding:2rem}.ds-report-body h3{margin:0 0 .75rem;font-size:1.5rem}.ds-report-body p{max-width:32rem;margin:0;color:#a8a8b3;line-height:1.6}.ds-report:hover{border-color:#4b5563}.ds-report:focus-within{outline:3px solid var(--wm-cyan,#697B93);outline-offset:2px}"
     },
     {
       "name": "Appearance Segment",
       "kind": "chip",
       "description": "Controle segmentado para temas e preferências de leitura.",
       "html": "<div class=\"ds-segment\" role=\"group\" aria-label=\"Tema\"><button aria-pressed=\"true\">Escuro</button><button aria-pressed=\"false\">Claro</button><button aria-pressed=\"false\">Sépia</button><button aria-pressed=\"false\">Foco</button></div>",
-      "css": ".ds-segment{display:flex;gap:.25rem;padding:.2rem;border-radius:.5rem;background:#374151;font-family:Inter,ui-sans-serif,system-ui,sans-serif}.ds-segment button{flex:1 1 auto;min-height:2.1rem;padding:.35rem .5rem;border:0;border-radius:.375rem;background:transparent;color:#a8a8b3;font-size:.82rem;font-weight:600;cursor:pointer;transition:background-color 180ms cubic-bezier(.4,0,.2,1),color 180ms cubic-bezier(.4,0,.2,1)}.ds-segment button:hover{color:#e6e6e6}.ds-segment button[aria-pressed=true]{background:#111827;color:#e6e6e6;box-shadow:0 1px 2px hsl(220 40% 4%/.15)}.ds-segment button:focus-visible{outline:3px solid var(--wm-cyan,#38bdf8);outline-offset:2px}.ds-segment button:active{background:#1f2937}"
+      "css": ".ds-segment{display:flex;gap:.25rem;padding:.2rem;border-radius:.5rem;background:#374151;font-family:Inter,ui-sans-serif,system-ui,sans-serif}.ds-segment button{flex:1 1 auto;min-height:2.1rem;padding:.35rem .5rem;border:0;border-radius:.375rem;background:transparent;color:#a8a8b3;font-size:.82rem;font-weight:600;cursor:pointer;transition:background-color 180ms cubic-bezier(.4,0,.2,1),color 180ms cubic-bezier(.4,0,.2,1)}.ds-segment button:hover{color:#e6e6e6}.ds-segment button[aria-pressed=true]{background:#111827;color:#e6e6e6;box-shadow:0 1px 2px hsl(220 40% 4%/.15)}.ds-segment button:focus-visible{outline:3px solid var(--wm-cyan,#697B93);outline-offset:2px}.ds-segment button:active{background:#1f2937}"
     },
     {
       "name": "Learning Progress Meter",
       "kind": "custom",
       "description": "Progresso sóbrio que sempre combina fraçêo, porcentagem e barra.",
       "html": "<div class=\"ds-meter\" role=\"progressbar\" aria-valuenow=\"42\" aria-valuemin=\"0\" aria-valuemax=\"100\"><div class=\"ds-meter-label\"><span>Sua jornada</span><strong>40 de 96 · 42%</strong></div><div class=\"ds-meter-track\"><span></span></div></div>",
-      "css": ".ds-meter{max-width:32rem;color:#e6e6e6;font-family:Inter,ui-sans-serif,system-ui,sans-serif}.ds-meter-label{display:flex;justify-content:space-between;gap:1rem;margin-bottom:.5rem;color:#a8a8b3;font-size:.875rem}.ds-meter-label strong{color:#e6e6e6}.ds-meter-track{width:100%;height:.5rem;overflow:hidden;border-radius:9999px;background:#374151}.ds-meter-track span{display:block;width:42%;height:100%;border-radius:inherit;background:#34d399;transition:width 320ms cubic-bezier(.4,0,.2,1)}.ds-meter:focus-within{outline:3px solid var(--wm-cyan,#38bdf8);outline-offset:2px}"
+      "css": ".ds-meter{max-width:32rem;color:#e6e6e6;font-family:Inter,ui-sans-serif,system-ui,sans-serif}.ds-meter-label{display:flex;justify-content:space-between;gap:1rem;margin-bottom:.5rem;color:#a8a8b3;font-size:.875rem}.ds-meter-label strong{color:#e6e6e6}.ds-meter-track{width:100%;height:.5rem;overflow:hidden;border-radius:9999px;background:#374151}.ds-meter-track span{display:block;width:42%;height:100%;border-radius:inherit;background:#34d399;transition:width 320ms cubic-bezier(.4,0,.2,1)}.ds-meter:focus-within{outline:3px solid var(--wm-cyan,#697B93);outline-offset:2px}"
     }
   ],
   "narrative": {

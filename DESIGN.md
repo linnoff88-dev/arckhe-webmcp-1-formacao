@@ -3,7 +3,7 @@ name: "Formaçêo WebMCP — Sites e Agentes do Zero ao Expert"
 description: "Portal técnico ARCKHÉ que transforma diagnóstico em uma jornada de formaçêo orientada por evidências."
 colors:
   decision-amber: "#facc15"
-  operational-cyan: "#38bdf8"
+  operational-cyan: "#697B93"
   canvas-dark: "#111827"
   surface-dark: "#1f2937"
   surface-raised: "#374151"

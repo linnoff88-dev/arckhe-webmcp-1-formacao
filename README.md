@@ -1,79 +1,68 @@
-ï»¿# FormaêÂ§êÂ£o WebMCP ê¢â¬â do Zero ao Expert
+[![arckhe-webmcp-1-formacao — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+# Formação WebMCP — do Zero ao Expert
 
+Repositório central da formação. Apresenta a visão completa das quatro fases, os
+pré-requisitos, a progressão pedagógica e os critérios de certificação.
 
-RepositêÂ³rio central da formaêÂ§êÂ£o. Apresenta a visêÂ£o completa das quatro fases, os
-prêÂ©-requisitos, a progressêÂ£o pedagêÂ³gica e os critêÂ©rios de certificaêÂ§êÂ£o.
-
-O diagnêÂ³stico inicial êÂ© realizado pelo **WebMCP Readiness**, aplicativo independente
-que analisa um site e responde se ele estêÂ¡ preparado para ser descoberto e operado
+O diagnóstico inicial é realizado pelo **WebMCP Readiness**, aplicativo independente
+que analisa um site e responde se ele está preparado para ser descoberto e operado
 por agentes.
 
 ## As quatro fases
 
-1. **WebMCP Builder** ê¢â¬â fundamentos, ambiente e ferramentas declarativas e imperativas.
-2. **WebMCP Integrator** ê¢â¬â desenho de ferramentas, estado, migraêÂ§êÂ£o e frameworks.
-3. **WebMCP Agent Developer** ê¢â¬â descoberta, execuêÂ§êÂ£o e loop conversacional.
-4. **WebMCP Expert** ê¢â¬â seguranêÂ§a, backend/MCP, evals, produêÂ§êÂ£o e governanêÂ§a.
+1. **WebMCP Builder** — fundamentos, ambiente e ferramentas declarativas e imperativas.
+2. **WebMCP Integrator** — desenho de ferramentas, estado, migração e frameworks.
+3. **WebMCP Agent Developer** — descoberta, execução e loop conversacional.
+4. **WebMCP Expert** — segurança, backend/MCP, evals, produção e governança.
 
 ## Aplicativo WebMCP Readiness
 
-O diagnêÂ³stico deve receber uma URL, abrir o site em um navegador controlado e gerar
-um relatêÂ³rio com:
+O diagnóstico deve receber uma URL, abrir o site em um navegador controlado e gerar
+um relatório com:
 
 - compatibilidade do navegador e disponibilidade de `document.modelContext`;
-- contexto seguro, origem e polêÂ­ticas de permissêÂ£o;
+- contexto seguro, origem e políticas de permissão;
 - ferramentas declarativas e imperativas encontradas;
-- validade dos nomes, descriêÂ§êÂµes e schemas;
-- classificaêÂ§êÂ£o entre leitura, mutaêÂ§êÂ£o e aêÂ§êÂ£o crêÂ­tica;
-- confirmaêÂ§êÂµes humanas e controles contra duplicidade;
+- validade dos nomes, descrições e schemas;
+- classificação entre leitura, mutação e ação crítica;
+- confirmações humanas e controles contra duplicidade;
 - respostas estruturadas, cancelamento e tratamento de erros;
-- sincronizaêÂ§êÂ£o entre execuêÂ§êÂ£o da ferramenta e atualizaêÂ§êÂ£o da interface;
-- riscos de seguranêÂ§a e conteêÂºdo nêÂ£o confiêÂ¡vel;
-- fallback, observabilidade e prontidêÂ£o para produêÂ§êÂ£o.
+- sincronização entre execução da ferramenta e atualização da interface;
+- riscos de segurança e conteúdo não confiável;
+- fallback, observabilidade e prontidão para produção.
 
-O resultado terêÂ¡ nota, evidêÂªncias e recomendaêÂ§êÂµes, sem executar automaticamente
-aêÂ§êÂµes mutêÂ¡veis ou irreversêÂ­veis.
+O resultado terá nota, evidências e recomendações, sem executar automaticamente
+ações mutáveis ou irreversíveis.
 
-Use o aplicativo em [webmcp.ARCKHÉ.pro](https://webmcp.ARCKHÉ.pro/) ou consulte o
-[repositêÂ³rio pêÂºblico](https://github.com/linnoff88-dev/webmcp-readiness). Veja tambêÂ©m
+Use o aplicativo em [webmcp.https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao](https://webmcp.https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/) ou consulte o
+[repositório público](https://github.com/linnoff88-dev/webmcp-readiness). Veja também
 [docs/arquitetura-dos-repos.md](docs/arquitetura-dos-repos.md).
 
-## ProgressêÂ£o entre repositêÂ³rios
+## Progressão entre repositórios
 
 A passagem entre fases segue um manifesto comum e preserva o estado da camada de
-aprendizagem ARCKHÉ. A arquitetura completa estêÂ¡ em
+aprendizagem ARCKHÉ AI. A arquitetura completa está em
 [docs/progressao-automatica.md](docs/progressao-automatica.md).
 
 ## Executar o Repo 1
 
-O conteêÂºdo êÂ© estêÂ¡tico. Abra `index.html` ou publique a raiz com qualquer servidor
+O conteúdo é estático. Abra `index.html` ou publique a raiz com qualquer servidor
 HTTP. Para validar a estrutura, use `npm run check`.
 
 ## Entregas implementadas
 
-- landing responsiva da formaêÂ§êÂ£o;
-- mapa das quatro fases e seis repositêÂ³rios;
-- progresso, jornada e preferêÂªncias de leitura ARCKHÉ v2;
-- integraêÂ§êÂ£o com o WebMCP Readiness independente;
-- diagnêÂ³stico, relatêÂ³rio e exportaêÂ§êÂ£o JSON em `webmcp.ARCKHÉ.pro`;
+- landing responsiva da formação;
+- mapa das quatro fases e seis repositórios;
+- progresso, jornada e preferências de leitura ARCKHÉ AI v2;
+- integração com o WebMCP Readiness independente;
+- diagnóstico, relatório e exportação JSON em `webmcp.https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao`;
 - testes estruturais com `npm run check`.
 
-<!-- ARCKHÉ-backlink:v1 -->
+<!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://www.ARCKHÉ AI/cursos/246-formacao-webmcp-sites-e-agentes-do-zero-ao-expert/)
-- [Guia: como aprender inteligêÂªncia artificial](https://www.ARCKHÉ AI/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://www.ARCKHÉ AI/cursos/)
-<!-- /ARCKHÉ-backlink:v1 -->
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
-  <p><strong>ARCKHÉ AI</strong></p>
-</div>
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/cursos/246-formacao-webmcp-sites-e-agentes-do-zero-ao-expert/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/aprender-inteligencia-artificial/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/cursos/)
+<!-- /arckhe-backlink:v1 -->
