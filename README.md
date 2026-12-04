@@ -36,7 +36,7 @@ O resultado terá nota, evidências e recomendações, sem executar automaticame
 ações mutáveis ou irreversíveis.
 
 Use o aplicativo em [webmcp.https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao](https://webmcp.https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/) ou consulte o
-[repositório público](https://github.com/linnoff88-dev/webmcp-readiness). Veja também
+[repositório público](https://github.com/linnoff88-dev/arckhe-webmcp-readiness). Veja também
 [docs/arquitetura-dos-repos.md](docs/arquitetura-dos-repos.md).
 
 ## Progressão entre repositórios
@@ -62,7 +62,7 @@ HTTP. Para validar a estrutura, use `npm run check`.
 <!-- arckhe-backlink:v1 -->
 ## Mais no ARCKHÉ AI
 
-- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/cursos/246-formacao-webmcp-sites-e-agentes-do-zero-ao-expert/)
-- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/aprender-inteligencia-artificial/)
-- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/cursos/)
+- [Ficha completa deste curso](https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/)
+- [Guia: como aprender inteligência artificial](https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/)
+- [Todos os cursos](https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/)
 <!-- /arckhe-backlink:v1 -->
