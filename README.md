@@ -35,7 +35,7 @@ um relatório com:
 O resultado terá nota, evidências e recomendações, sem executar automaticamente
 ações mutáveis ou irreversíveis.
 
-Use o aplicativo em [webmcp.https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao](https://webmcp.https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/) ou consulte o
+Use o aplicativo em [webmcp.https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/](https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/) ou consulte o
 [repositório público](https://github.com/linnoff88-dev/arckhe-webmcp-readiness). Veja também
 [docs/arquitetura-dos-repos.md](docs/arquitetura-dos-repos.md).
 
@@ -56,7 +56,7 @@ HTTP. Para validar a estrutura, use `npm run check`.
 - mapa das quatro fases e seis repositórios;
 - progresso, jornada e preferências de leitura ARCKHÉ AI v2;
 - integração com o WebMCP Readiness independente;
-- diagnóstico, relatório e exportação JSON em `webmcp.https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao`;
+- diagnóstico, relatório e exportação JSON em `webmcp.https://linnoff88-dev.github.io/arckhe-webmcp-1-formacao/;
 - testes estruturais com `npm run check`.
 
 <!-- arckhe-backlink:v1 -->
